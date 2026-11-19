@@ -1,0 +1,22 @@
+export const images = {
+  hero: "/795c9c08-06f4-43f9-b8b5-8d9dd23f0732.jpg",
+  cardPortrait: "/9ebb7fb6-b791-49dd-a3df-004f4c8e7fe7.jpg",
+  cardColor: "/78aed7fd-d391-4c95-b0b4-bafe58edae45.jpg",
+  cardMedia: "/95895dc4-bcb5-4783-9c0c-092ae4a35941.jpg",
+  ctaBg: "/30099633-49c6-48ff-b47c-c79fd2cba933.jpg",
+  athlete: "/a38dc9d1-f7e7-4342-85bb-967d616d02a7.jpg",
+  leaves: "/853c96af-cd47-42f1-8c2f-226e1ee9a947.jpg",
+  sky: "/ca3c3740-937e-4353-8d65-0f14df5a64ff.jpg",
+  eye: "/2901e45d-e572-4a11-84a4-ebdfd159c8a8.jpg",
+  dashboard: "/855cd93c-8b5c-471f-bd7d-c7385f104660.jpg",
+  brand: "/f7e5e917-3b98-47d0-b5cb-d9fb9864833c.jpg",
+  store: "/7b843f4b-9522-404e-aa7a-00539b8edd41.jpg",
+  wireframes: "/5742a657-1c3f-43f5-9d77-87462787eadb.jpg",
+  swatches: "/2ae13fcd-d591-493c-b816-de618849350a.jpg",
+  code: "/2855c71e-f11b-46c6-9110-902c5ed71cc7.jpg",
+  crew1: "/crew/gowtham.jpg",
+  crew2: "/crew/vishal.jpg",
+  crew3: "/05606635-655f-4a60-be92-ec7bd69ee012.jpg",
+  crew4: "/1bac531b-8b6a-4b55-b380-291d8c79a9cb.jpg",
+  process: "/2f8d6f6c-a576-45e0-9c8a-2a1bf27ebeee.jpg"
+};
