@@ -97,7 +97,7 @@ export function Footer() {
       </div>
 
       <div className="relative mt-20 overflow-hidden" aria-hidden="true">
-        <p data-footer-word className="flex items-center justify-between font-heading text-[23vw] font-semibold leading-[0.78] tracking-[-0.07em]">
+        <p data-footer-word className="flex items-center justify-between gap-2 font-heading text-[clamp(4.5rem,23vw,16rem)] font-semibold leading-[0.78] tracking-[-0.07em]">
           <span>TCC</span>
           <SparkMark className="h-[0.62em] w-[0.62em] animate-spin-slow text-brand" />
         </p>

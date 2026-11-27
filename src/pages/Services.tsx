@@ -62,7 +62,7 @@ export function Services() {
         <SectionLabel label="Related work" aside="Sample case studies" />
         <RevealText lines={['Specialisms', 'in practice.']} className="mt-8 font-heading text-[clamp(2.4rem,5vw,5rem)] font-medium uppercase leading-[0.92] tracking-[-0.05em]" />
         <div className="mt-14 grid gap-x-8 gap-y-14 md:grid-cols-3">
-          {[projects[0], projects[2], projects[5]].map((p, i) =>
+          {projects.map((p, i) =>
           <div key={p.slug} className={i === 1 ? 'md:mt-20' : ''}>
               <ProjectCard project={p} aspect="aspect-[4/5]" />
             </div>

@@ -128,7 +128,7 @@ export function Hero() {
                 </div>
               </div>
             </div>
-            <div data-pointer-cards className="hidden sm:block lg:-mr-12">
+            <div data-pointer-cards className="hidden max-w-full overflow-hidden sm:block lg:justify-self-end">
               <HeroCards />
             </div>
           </div>

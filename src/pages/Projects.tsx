@@ -39,9 +39,9 @@ export function Projects() {
     <>
       <PageHeader
         label="Work"
-        aside="Sample case studies"
+        aside="Case studies"
         title={['Work that', <span key="b">earns <em className="font-serif font-normal normal-case">attention.</em></span>]}
-        intro="A selection of sample case studies showing how TCC approaches product design, websites, branding, e-commerce and content. Real client work will be added as it is approved for publication." />
+        intro="Nutriments and Brown Fening Tea — e-commerce and brand experiences built by TCC." />
       
 
       <section data-nav-theme="auto" aria-label="Projects" className="bg-background section-space text-foreground">

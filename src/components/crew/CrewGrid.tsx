@@ -1,13 +1,17 @@
 import React, { useRef, useState } from 'react';
 import { crew } from '../../data/crew';
-import { gsap, useGSAP, DESKTOP_MOTION, MOTION_OK } from '../../utils/gsap';
+import { gsap, useGSAP, MOTION_OK } from '../../utils/gsap';
 import { CrewCard } from './CrewCard';
+import { useCrewGridMotion } from './useCrewGridMotion';
 
-const offsets = ['lg:mt-0', 'lg:mt-20', 'lg:mt-8', 'lg:mt-28'];
+const offsets = ['lg:mt-0', 'lg:mt-20', 'lg:mt-8', 'lg:mt-28', 'lg:mt-12', 'lg:mt-24'];
 
 export function CrewGrid() {
-  const ref = useRef<HTMLDivElement>(null);
+  const pin = useRef<HTMLDivElement>(null);
+  const track = useRef<HTMLDivElement>(null);
   const [expanded, setExpanded] = useState<string | null>(null);
+
+  useCrewGridMotion(pin, track, crew.length);
 
   useGSAP(
     () => {
@@ -20,25 +24,19 @@ export function CrewGrid() {
           stagger: 0.08,
           delay: 0.5,
           ease: 'expo.out',
-          scrollTrigger: { trigger: ref.current, start: 'top 75%', toggleActions: 'play none play reverse' }
+          scrollTrigger: { trigger: pin.current, start: 'top 75%', toggleActions: 'play none play reverse' }
         });
       });
-      mm.add(DESKTOP_MOTION, () => {
-        gsap.fromTo(
-          '[data-crew-row]',
-          { x: 60 },
-          { x: -60, ease: 'none', scrollTrigger: { trigger: ref.current, start: 'top bottom', end: 'bottom top', scrub: true } }
-        );
-      });
     },
-    { scope: ref }
+    { scope: pin }
   );
 
   return (
-    <div ref={ref}>
+    <div ref={pin} className="w-full overflow-hidden lg:min-h-[88svh] lg:flex lg:flex-col lg:justify-center">
       <div
+        ref={track}
         data-crew-row
-        className="no-scrollbar flex snap-x snap-mandatory gap-5 overflow-x-auto pb-4 lg:grid lg:grid-cols-4 lg:items-start lg:gap-6 lg:overflow-visible">
+        className="no-scrollbar flex w-max snap-x snap-mandatory gap-4 overflow-x-auto pb-4 sm:gap-5 lg:gap-6 lg:overflow-visible lg:pb-6 lg:snap-none">
         
         {crew.map((member, i) =>
         <CrewCard
@@ -46,7 +44,7 @@ export function CrewGrid() {
           member={member}
           expanded={expanded === member.id}
           onToggle={() => setExpanded((cur) => cur === member.id ? null : member.id)}
-          className={`w-[72vw] shrink-0 snap-start sm:w-[44vw] lg:w-auto ${offsets[i % offsets.length]}`} />
+          className={`w-[min(78vw,19.5rem)] shrink-0 snap-start sm:w-[min(44vw,20rem)] lg:w-[min(26vw,18.5rem)] xl:w-[17.5rem] ${offsets[i % offsets.length]}`} />
 
         )}
       </div>

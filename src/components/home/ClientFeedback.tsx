@@ -42,8 +42,8 @@ export function ClientFeedback() {
               exit={{ opacity: 0, x: dir * -60 }}
               transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}>
               
-              <blockquote className="font-serif text-[clamp(1.8rem,3.6vw,3.4rem)] leading-[1.1] tracking-[-0.01em]">“{item.quote}”</blockquote>
-              <figcaption className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm">
+              <blockquote className="font-serif text-[clamp(1.6rem,5vw,3.4rem)] leading-[1.12] tracking-[-0.01em]">“{item.quote}”</blockquote>
+              <figcaption className="mt-8 flex flex-col gap-2 text-sm sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-6 sm:gap-y-2">
                 <span className="font-medium">{item.name}</span>
                 <span className="text-muted-foreground">{item.company}</span>
                 <span className="text-muted-foreground">Project: {item.project}</span>
@@ -51,7 +51,7 @@ export function ClientFeedback() {
             </motion.figure>
           </AnimatePresence>
         </div>
-        <div data-reveal-item className="flex items-end gap-3 lg:col-span-2 lg:flex-col lg:items-end lg:justify-between">
+        <div data-reveal-item className="flex flex-wrap items-center justify-between gap-3 sm:col-span-full lg:col-span-2 lg:flex-col lg:items-end lg:justify-between">
           <span className="font-mono text-sm tabular-nums text-muted-foreground">
             0{index + 1} / 0{total}
           </span>

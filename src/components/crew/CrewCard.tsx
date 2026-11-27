@@ -10,7 +10,7 @@ type CrewCardProps = {member: CrewMember;expanded: boolean;onToggle: () => void;
 export function CrewCard({ member, expanded, onToggle, className = '' }: CrewCardProps) {
   const panelId = `crew-panel-${member.id}`;
   return (
-    <article data-crew-card className={`group ${className}`}>
+    <article data-crew-card className={`group min-w-0 ${className}`}>
       <div onClick={onToggle} className="cursor-pointer">
         <ParallaxImage
           src={member.image}
@@ -32,11 +32,11 @@ export function CrewCard({ member, expanded, onToggle, className = '' }: CrewCar
         aria-controls={panelId}
         className="mt-4 flex w-full items-start justify-between gap-3 rounded-lg text-left">
         
-        <span className="overflow-hidden">
+        <span className="min-w-0 flex-1 overflow-hidden">
           <span data-crew-name className="block text-xl font-medium tracking-[-0.03em]">
             {member.name}
           </span>
-          <span data-crew-role className="mt-1 block text-[11px] uppercase tracking-[0.18em] text-muted-foreground">
+          <span data-crew-role className="mt-1 block text-[11px] uppercase leading-snug tracking-[0.18em] text-muted-foreground">
             {member.role}
           </span>
           {member.nickname && <span className="sr-only">{member.nickname}</span>}

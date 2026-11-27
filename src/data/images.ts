@@ -14,9 +14,11 @@ export const images = {
   wireframes: "/5742a657-1c3f-43f5-9d77-87462787eadb.jpg",
   swatches: "/2ae13fcd-d591-493c-b816-de618849350a.jpg",
   code: "/2855c71e-f11b-46c6-9110-902c5ed71cc7.jpg",
-  crew1: "/crew/gowtham.jpg",
+  crew1: "/efe6d06e-b488-4578-8c06-b7411c55cee6.jpg",
   crew2: "/crew/vishal.jpg",
   crew3: "/05606635-655f-4a60-be92-ec7bd69ee012.jpg",
   crew4: "/1bac531b-8b6a-4b55-b380-291d8c79a9cb.jpg",
+  crew5: "/339c8288-3514-45f7-ba27-f426f00be76c.jpg",
+  crew6: "/9ebb7fb6-b791-49dd-a3df-004f4c8e7fe7.jpg",
   process: "/2f8d6f6c-a576-45e0-9c8a-2a1bf27ebeee.jpg"
 };

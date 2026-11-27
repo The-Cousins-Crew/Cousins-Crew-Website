@@ -41,4 +41,24 @@ export const crew: CrewMember[] = [
   skills: ['Backend development', 'APIs', 'System logic', 'Data'],
   responsibilities: ['Builds the backend', 'Designs the system logic', 'Keeps the product running'],
   image: images.crew4
+},
+{
+  id: 'nivedha',
+  name: 'Nivedha',
+  role: 'Content & SEO',
+  nickname: 'Story Weaver',
+  bio: 'Shapes on-brand copy and helps sites earn visibility — clear messaging, structured pages and search that matches how people look.',
+  skills: ['Content strategy', 'SEO', 'On-page optimization', 'Editorial'],
+  responsibilities: ['Writes and structures site content', 'Optimizes pages for search', 'Keeps tone consistent across channels'],
+  image: images.crew5
+},
+{
+  id: 'pravallika',
+  name: 'Pravallika',
+  role: 'Content & SEO',
+  nickname: 'Visibility Lead',
+  bio: 'Partners on content planning and technical SEO so launches ship with copy, metadata and structure search engines can read.',
+  skills: ['SEO audits', 'Keyword research', 'Content planning', 'Analytics'],
+  responsibilities: ['Plans content calendars with the crew', 'Improves search performance', 'Tracks content and SEO metrics'],
+  image: images.crew6
 }];
